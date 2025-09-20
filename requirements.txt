@@ -1,2 +1,4 @@
 langchain
 langchain_core
+streamlit
+python-dotenv
